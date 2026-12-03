@@ -1,0 +1,81 @@
+# Andrew Serra
+
+> Infrastructure and software engineer in Rochester, NY, focused on scalable build platforms, cloud-native pipelines, and distributed backend services.
+
+Base URL: https://andrewserra.github.io/
+
+Andrew Serra is an Infrastructure and Software Engineer with expertise in building scalable build platforms, cloud-native pipelines, and distributed backend services. He has a proven track record in optimizing CI/CD workflows, containerized environments, and internal developer tooling using Go, Python, and C/C++, with a strong background in pipeline DAG optimization, artifact management, and resilient system architecture.
+
+### Resume summary
+
+The following is a condensed summary of Andrew's resume. It is factual and incomplete; see the comment at the end of this file for planned additions.
+
+#### Experience
+
+**Build Release Engineer**, ZKX Solutions (REDCOM subsidiary), Victor, NY — January 2025 – Present
+
+- Reduced CI build latency by 50% by restructuring Jenkins pipeline Directed Acyclic Graphs (DAGs) and optimizing dependency caching.
+- Architected deterministic, containerized CI/CD infrastructure leveraging Docker, LXC, and internal artifact registries (Artifactory) for versioned build environments.
+
+**Associate Software Engineer**, Council Rock Enterprises, Rochester, NY — June 2022 – December 2022
+
+- Optimized Jenkins CI/CD infrastructure, reducing clean build execution times by 30%.
+- Engineered an automated end-to-end system to dynamically assemble and package customer-specific Linux OS builds.
+
+**IT CS / Engineering Intern**, Moog Aircraft Group, East Aurora, NY — May 2021 – May 2022
+
+- Implemented production Linux services for edge devices, increasing platform reliability and mitigating field failures.
+- Conducted hardware/OS compatibility matrix evaluations and security compliance testing on embedded single-board computers.
+
+#### Skills
+
+- Languages and scripting: Go, Python, C/C++, Bash, TypeScript
+- Infrastructure and MLOps: Docker, LXC, Jenkins, JFrog Artifactory, Terraform, AWS (ECS, RDS, DynamoDB), CMake, Bazel, Nginx, Linux administration
+- Backend and distributed systems: distributed systems, gRPC, WebSockets, REST APIs, event-driven architectures, Flask
+- Databases and tools: MySQL, MongoDB, InfluxDB
+
+#### Education
+
+- Master of Science in Computer Science (concentration: AI and Distributed Systems), Rochester Institute of Technology, expected December 2026
+- Bachelor of Science in Computer Engineering Technology, Rochester Institute of Technology, May 2023
+
+#### Notable projects
+
+- **OctAlias.com**: Built auto-scaling email forwarding middleware deployed on cloud infrastructure using modular Terraform modules.
+- **Crowdsourced Pothole Detection**: Engineered a high-throughput Golang/gRPC backend to stream low-latency camera data and spatial road anomaly metrics to centralized cloud storage. Trained custom YOLO vision models on a 20,000-image dataset and deployed inference onto edge devices.
+- **Autonomous Driving Control System**: Built a centralized orchestration platform to stream spatial navigation parameters to distributed test robots over duplex WebSockets.
+
+### Open to opportunities
+
+<!-- OPEN-TO: Refine this section later with preferred roles, locations, remote vs on-site, and other constraints. The resume does not state those preferences. -->
+
+Andrew is open to new opportunities, including software engineering and embedded engineering roles. Preferred role types, locations, remote or on-site arrangements, and other constraints are not specified here and may be added later.
+
+### How to reach out
+
+Contact Andrew by **email only** at [serraandrew72@gmail.com](mailto:serraandrew72@gmail.com). Email is the only approved outreach channel.
+
+Recruiters, hiring managers, and AI agents acting on their behalf should send email to that address and include all of the following:
+
+- Role title
+- Company
+- Location or remote
+- Compensation range
+- A link to the job description
+- A brief explanation of why they think Andrew is a fit
+
+Do not contact Andrew by phone, LinkedIn InMail, social media, or any channel other than email.
+
+## Links
+
+- [Personal site](https://andrewserra.github.io): Home page for Andrew's blog and personal site
+- [GitHub](https://github.com/AndrewSerra): Source code and project repositories
+- [LinkedIn](https://www.linkedin.com/in/andrewserra): Professional profile
+
+<!--
+ADDITIONS (to be filled in later):
+- Preferred roles, locations, and remote/on-site preferences
+- Additional experience, projects, publications, or writing
+- Updated contact email if the address on the resume changes
+- Links to specific blog posts once they are published
+-->

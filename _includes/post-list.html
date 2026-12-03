@@ -1,0 +1,23 @@
+{%- assign date_format = site.minima.date_format | default: "%B %-d, %Y" -%}
+{%- if include.posts and include.posts.size > 0 -%}
+  <ul class="post-list">
+    {%- for post in include.posts -%}
+      {%- assign category_url = site.category_pages[post.category] -%}
+      <li>
+        <span class="post-meta">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: date_format }}</time>
+          {%- if category_url -%}
+            <span aria-hidden="true"> · </span><a href="{{ category_url | relative_url }}">{{ post.category | escape }}</a>
+          {%- elsif post.category -%}
+            <span aria-hidden="true"> · </span>{{ post.category | escape }}
+          {%- endif -%}
+        </span>
+        <h2>
+          <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+        </h2>
+      </li>
+    {%- endfor -%}
+  </ul>
+{%- else -%}
+  <p>No posts yet.</p>
+{%- endif -%}

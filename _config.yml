@@ -1,0 +1,62 @@
+title: Andrew Serra
+author: Andrew Serra
+email: serraandrew72@gmail.com
+description: Infrastructure and software engineer in Rochester, NY.
+url: https://andrewserra.github.io
+baseurl: ""
+lang: en
+timezone: America/New_York
+
+# Minima 2.5.1 (the theme GitHub Pages ships) is vendored in _sass/ and
+# _layouts/. The theme gem always loads jekyll-feed, and Pages will not let
+# that dependency be skipped, so the gem is disabled here.
+theme: null
+
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# Do not add jekyll-feed. It publishes /feed.xml.
+plugins:
+  - jekyll-seo-tag
+
+permalink: /:year/:month/:day/:title/
+
+minima:
+  date_format: "%B %-d, %Y"
+
+header_pages:
+  - opinions.md
+  - projects.md
+  - about.md
+
+category_pages:
+  Opinions: /opinions/
+  Projects: /projects/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+# llms.txt lives at the repository root and is published as a static file
+# at /llms.txt. Do not list it here.
+exclude:
+  - .sass-cache
+  - .jekyll-cache
+  - .bundle
+  - .bundle-home
+  - gemfiles
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - README.md
