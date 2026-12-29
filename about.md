@@ -8,4 +8,4 @@ I'm Andrew Serra, an infrastructure and software engineer in Rochester, NY. At Z
 
 - [GitHub](https://github.com/AndrewSerra)
 - [LinkedIn](https://www.linkedin.com/in/andrewserra)
-- [serraandrew72@gmail.com](mailto:serraandrew72@gmail.com)
+- {% include email-link.html %}
