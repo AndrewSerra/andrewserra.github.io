@@ -1,0 +1,11 @@
+{%- comment -%}
+  Assemble the contact address in the browser so generated HTML never
+  contains a plain email or mailto: URL. Source of truth is site.email.
+  Keep the script in assets/js so kramdown cannot rewrite it.
+{%- endcomment -%}
+{%- assign email_user = site.email | split: "@" | first -%}
+{%- assign email_host = site.email | split: "@" | last -%}
+{%- assign email_domain = email_host | split: "." | first -%}
+{%- assign email_tld = email_host | split: "." | last -%}
+<span class="js-email" data-user="{{ email_user | escape }}" data-domain="{{ email_domain | escape }}" data-tld="{{ email_tld | escape }}">{{ email_user | escape }} [at] {{ email_domain | escape }} [dot] {{ email_tld | escape }}</span>
+<script src="{{ '/assets/js/email.js' | relative_url }}"></script>
